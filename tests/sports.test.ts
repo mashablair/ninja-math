@@ -96,8 +96,8 @@ test('badges come only from real logs, with the day each was earned',()=>{
   assert.equal(earned(mixed).mix,'2026-11-12');
   assert.equal(earned(mixed)['first-other'],'2026-11-12');
   assert.equal(earned(mixed).all,undefined);
-  const all=[...mixed,entry('snorkeling',40,'2026-12-20',7),entry('water-skiing',40,'2026-12-27',8)];
-  assert.equal(earned(all).all,'2026-12-27');
+  const all=[...mixed,entry('snorkeling',40,'2026-12-20',7),entry('water-skiing',40,'2026-12-27',8),entry('ice-skating',40,'2026-12-28',9),entry('yoga',30,'2026-12-29',10)];
+  assert.equal(earned(all).all,'2026-12-29');
   assert.equal(earned(all)['month-2026-12'],'2026-12-20');
   // Two different things she named herself count as two different sports.
   assert.equal(earned([other('Dance',30,'2026-11-09',1),other('Swimming',30,'2026-11-10',2),entry('gym',30,'2026-11-11',3)]).mix,'2026-11-11');

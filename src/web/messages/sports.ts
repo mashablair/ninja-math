@@ -3,7 +3,7 @@ import {pickFor,random,isWeekend} from './pick.ts';
 
 const DAILY=[
   'Move in a way that feels good today.',
-  'Gym, run, ride, snorkel, or ski. You pick.',
+  'Gym, run, ride, skate, or a quiet yoga stretch. You pick.',
   'Strong bodies help busy brains.',
   'Every bit of moving counts.',
   'Have fun out there, Ninja!',
@@ -35,7 +35,7 @@ export const sports:PracticeCopy={
   week:{done:'Sports logged',noun:'moving',empty:'Your sports days will show up here.'},
   journal:{
     note:'Each workout or adventure is saved on its own. Edits stay in the private backup history.',
-    empty:['Your sports story starts here.','Log a workout, a run, a ride, or a day on the water. This is your space.']
+    empty:['Your sports story starts here.','Log a workout, a ride, a skate, or a stretch. This is your space.']
   },
   today:{
     label:'Today’s sports',heading:'What did you do today?',
@@ -47,7 +47,7 @@ export const sports:PracticeCopy={
     itemLegend:'What did you do?',
     focus:{label:'Anything to remember?',placeholder:'e.g. 2 miles, leg day, saw a turtle'},
     defaultMinutes:30,
-    about:{gym:'your gym time',running:'your run','mountain-biking':'your ride',snorkeling:'your snorkeling','water-skiing':'your water skiing',other:'what you did'},
+    about:{gym:'your gym time',running:'your run','mountain-biking':'your ride',snorkeling:'your snorkeling','water-skiing':'your water skiing','ice-skating':'your skating',yoga:'your yoga',other:'what you did'},
     picked:name=>`Already picked, because you tapped ${name}. You can still switch.`
   },
   // A placeholder until the something-else ninja arrives.
@@ -76,10 +76,12 @@ export const sports:PracticeCopy={
       'mountain-biking':['Trail rider','First bike ride','Go mountain biking to earn this'],
       snorkeling:['Reef explorer','First snorkel','Go snorkeling to earn this'],
       'water-skiing':['Wave rider','First water skiing','Go water skiing to earn this'],
+      'ice-skating':['Ice glider','First skate','Go ice skating to earn this'],
+      yoga:['Calm and strong','First yoga','Do yoga to earn this'],
       other:['Something new','First something else','Try something else']
     },
     mix:['Mix it up','3 sports in one week','3 different sports in a week'],
-    all:['All-rounder','Tried all five sports','Try all five sports'],
+    all:['All-rounder','Tried all seven sports','Try all seven sports'],
     month:name=>[name,`Moved in ${name}`]
   }
 };

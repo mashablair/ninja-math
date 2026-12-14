@@ -135,7 +135,7 @@ main{max-width:1240px;margin:0 auto;padding:0 28px}
 .ninja-pic{background:color-mix(in srgb,var(--a) 30%,#fff)}
 .move-card{container-type:inline-size}
 .sport-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:18px}
-@container (min-width:600px){.sport-tiles{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@container (min-width:600px){.sport-tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .sport-tile{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:0;padding:14px 6px 12px;border:2px solid var(--line);border-radius:20px;background:var(--surface);font-size:1rem;font-weight:800;line-height:1.15;text-align:center}
 .sport-tile img{width:min(80px,100%);height:auto;aspect-ratio:1;border-radius:20px;background:color-mix(in srgb,var(--a) 30%,#fff)}
 .sport-tile:hover:not(:disabled){border-color:var(--accent-text);background:var(--tint)}

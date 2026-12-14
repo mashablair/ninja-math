@@ -36,7 +36,9 @@ export const SPORTS:PracticeSubject={
     {id:'running',name:'Running'},
     {id:'mountain-biking',name:'Mountain biking'},
     {id:'snorkeling',name:'Snorkeling'},
-    {id:'water-skiing',name:'Water skiing'}
+    {id:'water-skiing',name:'Water skiing'},
+    {id:'ice-skating',name:'Ice skating'},
+    {id:'yoga',name:'Yoga'}
   ],
   labels:{items:'sports',minutes:'moved',focus:'what you did'},
   minuteChoices:[15,30,45,60,90],other:{maxName:40},feel:true,goal:true,badges:{mix:3}
